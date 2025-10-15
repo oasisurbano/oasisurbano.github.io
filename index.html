@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Oasis Urbano - Tu refugio verde en la ciudad</title>
+  <style>
+    /* Estilos generales */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(to right, #2e7d32, #4caf50);
+      color: white;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 0 1.5rem;
+    }
+
+    section {
+      margin-bottom: 3rem;
+    }
+
+    h2 {
+      color: #2e7d32;
+      margin-bottom: 1.5rem;
+      font-size: 2rem;
+    }
+
+    .services, .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .service-card, .gallery-item {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .service-card:hover, .gallery-item:hover {
+      transform: translateY(-5px);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .contact-info {
+      background: white;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      margin-bottom: 2rem;
+    }
+
+    .contact-info p {
+      margin: 0.8rem 0;
+      font-size: 1.1rem;
+    }
+
+    .contact-info a {
+      color: #2e7d32;
+      text-decoration: none;
+    }
+
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+
+    form {
+      background: white;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    form label {
+      display: block;
+      margin: 1rem 0 0.5rem;
+      font-weight: bold;
+    }
+
+    form input,
+    form textarea {
+      width: 100%;
+      padding: 0.8rem;
+      margin-bottom: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+
+    form button {
+      background: #4caf50;
+      color: white;
+      border: none;
+      padding: 0.8rem 2rem;
+      font-size: 1.1rem;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    form button:hover {
+      background: #388e3c;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      .container {
+        padding: 0 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Oasis Urbano</h1>
+    <p>Tu refugio verde en la ciudad</p>
+  </header>
+
+  <div class="container">
+    <section>
+      <h2>Sobre Nosotros</h2>
+      <p>En <strong>Oasis Urbano</strong>, transformamos tus espacios exteriores en verdaderos paraísos verdes. Trabajamos con pasión y dedicación en Jesús María, Aguascalientes, para brindarte soluciones de jardinería que embellecen tu hogar o negocio y mejoran tu calidad de vida.</p>
+    </section>
+
+    <section>
+      <h2>Nuestros Servicios</h2>
+      <div class="services">
+        <div class="service-card">
+          <h3>Diseño de Jardinería</h3>
+          <p>Creación de espacios verdes personalizados según tus necesidades y estilo.</p>
+        </div>
+        <div class="service-card">
+          <h3>Mantenimiento</h3>
+          <p>Cuidado constante para que tu jardín luzca siempre impecable.</p>
+        </div>
+        <div class="service-card">
+          <h3>Poda</h3>
+          <p>Poda profesional de árboles, arbustos y setos para salud y estética.</p>
+        </div>
+        <div class="service-card">
+          <h3>Instalación de Pasto</h3>
+          <p>Colocación de pasto natural o sintético para áreas verdes completas.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Galería de Proyectos</h2>
+      <div class="gallery">
+        <div class="gallery-item">
+          <img src="https://via.placeholder.com/300x200/4CAF50/FFFFFF?text=Jardín+1" alt="Jardín 1">
+        </div>
+        <div class="gallery-item">
+          <img src="https://via.placeholder.com/300x200/8BC34A/FFFFFF?text=Jardín+2" alt="Jardín 2">
+        </div>
+        <div class="gallery-item">
+          <img src="https://via.placeholder.com/300x200/388E3C/FFFFFF?text=Jardín+3" alt="Jardín 3">
+        </div>
+        <div class="gallery-item">
+          <img src="https://via.placeholder.com/300x200/7CB342/FFFFFF?text=Jardín+4" alt="Jardín 4">
+        </div>
+      </div>
+      <p style="text-align: center; margin-top: 1rem; font-style: italic; color: #666;">
+        Pronto actualizaremos con fotos reales de nuestros trabajos.
+      </p>
+    </section>
+
+    <section>
+      <h2>Contáctanos</h2>
+      <div class="contact-info">
+        <p><strong>Zona de trabajo:</strong> Jesús María, Aguascalientes</p>
+        <p><strong>Teléfonos:</strong> 
+          <a href="tel:+524498866131">449 886 6131</a> • 
+          <a href="tel:+524498970643">449 897 0643</a>
+        </p>
+        <p><strong>Correo:</strong> 
+          <a href="mailto:oasisurbanojardineria@gmail.com">oasisurbanojardineria@gmail.com</a>
+        </p>
+      </div>
+
+      <form action="https://formspree.io/f/tu-form-id" method="POST">
+        <label for="name">Nombre</label>
+        <input type="text" id="name" name="nombre" required>
+
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Teléfono (opcional)</label>
+        <input type="tel" id="phone" name="telefono">
+
+        <label for="message">Mensaje</label>
+        <textarea id="message" name="mensaje" rows="5" required></textarea>
+
+        <button type="submit">Enviar mensaje</button>
+      </form>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Oasis Urbano - Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
